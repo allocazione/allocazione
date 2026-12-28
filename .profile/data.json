@@ -1,5 +1,5 @@
 {
- "key": "ceeeacae",
+ "key": "8322628d",
  "stars": 2,
  "contributions": 657,
  "repos": 16,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
